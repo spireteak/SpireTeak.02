@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpireTeak - Speech Training</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="green-decor"></div>
+
+    <div id="home-page" class="tab-content active">
+        <h2>SpireTeak ✨</h2>
+        <p class="subtitle">มาฝึกพูดไปกับหุ่นยนต์คู่หูของเรากันเถอะ!</p>
+        
+        <button class="connect-btn" id="connectBtn">🔌 กดเพื่อเชื่อมต่อหุ่นยนต์</button>
+        
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="พิมพ์คำศัพท์ฝึกพูดที่นี่...">
+            <button class="search-btn" onclick="searchWord()">ค้นหา</button>
+        </div>
+
+        <div id="resultBox" class="result-box">
+            <h3 id="wordTitle"></h3>
+            <span id="wordPronounce" class="pronounce-text"></span>
+            <button id="sendBtn" class="robot-btn" onclick="sendToRobot()">🤖 ส่งคำสั่งไปที่หุ่นยนต์</button>
+        </div>
+
+        <div id="errorBox" class="error-box">
+            🎈 ขณะนี้ยังไม่มีคำศัพท์นี้ในระบบ
+        </div>
+    </div>
+
+    <div id="stats-page" class="tab-content">
+        <h2>สถิติการใช้งาน 📊</h2>
+        <p class="subtitle">คำศัพท์ที่คุณเปิดฝึกพูดบ่อยที่สุด</p>
+        
+        <div id="mostUsedList" class="stats-list">
+            </div>
+        
+        <button class="clear-btn" onclick="clearHistory()">🧹 ล้างประวัติทั้งหมด</button>
+    </div>
+</div>
+
+<div class="floating-tab-menu">
+    <button class="tab-btn active" onclick="switchTab('home-page', this)"> ✨ หน้าแรก</button>
+    <button class="tab-btn" onclick="switchTab('stats-page', this)"> 📊 สถิติ</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
